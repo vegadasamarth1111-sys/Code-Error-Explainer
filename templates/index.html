@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Code Error Explainer</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<h1>Code Error Explainer</h1>
+
+<form method="POST">
+<select name="language" class="lang-select">
+  <option value="Java">Java</option>
+  <option value="Python">Python</option>
+  <option value="C++">C++</option>
+</select>
+<input type="text" name="error" placeholder="Enter error name">
+<button type="submit">Explain</button>
+</form>
+
+<h2 class="result">{{ explanation }}</h2>
+
+</body>
+</html>
