@@ -1,0 +1,51 @@
+{
+  "Java": {
+    "NullPointerException": "You tried to use an object that has no value (null).",
+    "ArrayIndexOutOfBoundsException": "You tried to access an array index outside the array size.",
+    "ConcurrentModificationException": "You modified a collection while iterating through it.",
+    "StackOverflowError": "Too many recursive method calls caused the stack memory to overflow.",
+    "OutOfMemoryError": "The JVM ran out of memory while trying to create new objects.",
+    "ClassCastException": "You tried to convert an object into an incompatible type.",
+    "IllegalArgumentException": "A method received an invalid argument.",
+    "IllegalStateException": "A method was called when the program state was inappropriate.",
+    "UnsupportedOperationException": "You attempted to modify an immutable collection.",
+    "NoSuchMethodException": "A method you tried to call does not exist.",
+    "NoSuchFieldException": "A field you tried to access does not exist in the class.",
+    "SecurityException": "The operation was blocked by the security manager.",
+    "InterruptedException": "A thread was interrupted while waiting or sleeping.",
+    "NegativeArraySizeException": "You attempted to create an array with a negative size.",
+    "ArrayStoreException": "You tried to store an incompatible object in an array."
+  },
+  "Python": {
+    "TypeError": "An operation was performed on a value of an inappropriate type.",
+    "ValueError": "A function received the correct type but an inappropriate value.",
+    "IndexError": "You tried to access a list index that does not exist.",
+    "KeyError": "You tried to access a dictionary key that does not exist.",
+    "NameError": "You tried to use a variable that has not been defined.",
+    "AttributeError": "You tried to access an attribute or method that does not exist.",
+    "ImportError": "Python could not import the requested module.",
+    "ModuleNotFoundError": "Python cannot find the module you are trying to import.",
+    "ZeroDivisionError": "You attempted to divide a number by zero.",
+    "IndentationError": "Your code indentation is incorrect.",
+    "SyntaxError": "Your code has invalid syntax.",
+    "RecursionError": "The maximum recursion depth was exceeded.",
+    "MemoryError": "The program ran out of memory.",
+    "FileNotFoundError": "Python cannot find the file you tried to open.",
+    "PermissionError": "The program does not have permission to access the file."
+  },
+  "C++": {
+    "SegmentationFault": "The program tried to access memory it is not allowed to access.",
+    "StackOverflow": "Too many nested function calls caused the stack to overflow.",
+    "HeapOverflow": "Too much memory was allocated on the heap.",
+    "DivideByZero": "You attempted to divide a number by zero.",
+    "NullPointerDereference": "You tried to use a pointer that points to nothing.",
+    "BufferOverflow": "You wrote more data to a buffer than it can hold.",
+    "InvalidArgument": "A function received an invalid argument.",
+    "OutOfRange": "You tried to access a container element outside its range.",
+    "BadAlloc": "Memory allocation failed.",
+    "LogicError": "An error occurred due to incorrect program logic.",
+    "RuntimeError": "An unexpected runtime error occurred.",
+    "LengthError": "You tried to create a container larger than the maximum allowed size.",
+    "DomainError": "A mathematical function received an invalid input domain."
+  }
+}
